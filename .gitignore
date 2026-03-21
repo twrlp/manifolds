@@ -1,0 +1,5 @@
+examples/
+reference/
+build/
+.claude/
+.DS_Store
