@@ -273,7 +273,8 @@ void Ui::ProcessGates()
     if(gate_trig_.FallingEdge())
     {
         strum_fired = true;
-        strum_flash_start_ = System::GetNow();
+        if(!internal_strum)
+            strum_flash_start_ = System::GetNow();
     }
 
     // D14 audio detect: count transitions (raw GPIO, no debounce)
